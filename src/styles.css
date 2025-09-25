@@ -58,3 +58,17 @@ body {
   color: var(--primary-color);
   font-size: 3rem;
 }
+
+.input-container label {
+  color: var(--primary-color);
+  font-size: 0.80rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+input:checked+.radio-tile {
+  background-color: var(--primary-color);
+  box-shadow: 0 0 12px var(--primary-color);
+  transform: scale(1.1);
+}
