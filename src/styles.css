@@ -72,3 +72,13 @@ input:checked+.radio-tile {
   box-shadow: 0 0 12px var(--primary-color);
   transform: scale(1.1);
 }
+
+
+input:hover+.radio-tile {
+  box-shadow: 0 0 12px var(--primary-color);
+}
+
+input:checked+.radio-tile ion-icon,
+input:checked+.radio-tile label {
+  color: white;
+}
